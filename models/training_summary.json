@@ -1,0 +1,7 @@
+{
+  "intent_split_accuracy": 0.8055555555555556,
+  "intent_qa_heldout_accuracy": 1.0,
+  "fraud_roc_auc": 1.0,
+  "fraud_pr_auc": 1.0,
+  "fraud_roc_auc_with_leak": 1.0
+}

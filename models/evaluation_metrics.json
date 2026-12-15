@@ -1,0 +1,11 @@
+{
+  "n_questions": 20,
+  "intent_accuracy_in_sample": 1.0,
+  "intent_accuracy_heldout": 1.0,
+  "policy_hit_at_3": 0.6875,
+  "policy_mrr": 0.6536458333333333,
+  "ticket_category_match_at_3": 0.8,
+  "risk_accuracy": 1.0,
+  "response_similarity_leave_one_out": 0.16846116730876362,
+  "action_keyword_coverage": 0.4992857142857144
+}
